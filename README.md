@@ -8,18 +8,20 @@ These are experimental builds. They are tested on one tablet only.
 
 ## Status
 
-| Works | Does not work (reported) | Not tested |
-|---|---|---|
-| Display, touch | Bluetooth | Headphone jack |
-| Wi-Fi | Rear camera (the front camera works) | |
-| Speaker sound | File transfer (MTP) cannot be picked in the USB menu. Workaround below | |
-| Accelerometer, light sensor | | |
-| Battery, USB charging | | |
-| Hardware video decoding (live streams checked in SOOP and Chzzk) | | |
-| OTA updates through the built-in Updater (from 24.0-20261206) | | |
+| Works | Not tested |
+|---|---|
+| Display, touch | Headphone jack |
+| Wi-Fi | Bluetooth pairing and Bluetooth audio |
+| Bluetooth: turning on and finding devices (from 24.0-20261207) | |
+| Front and rear camera (rear camera declared to apps from 24.0-20261207) | |
+| File transfer (MTP) and the other USB modes (from 24.0-20261207) | |
+| Speaker sound | |
+| Accelerometer, light sensor | |
+| Battery, USB charging | |
+| Hardware video decoding (live streams checked in SOOP and Chzzk) | |
+| OTA updates through the built-in Updater (from 24.0-20261206) | |
 
-- Bluetooth, the rear camera and MTP were reported by testers on the 23.2 build. 24.0 uses the same device code, so expect the same there. Fixes are being worked on.
-- **MTP workaround:** Settings → System → Developer options → Default USB configuration → **File transfer** (found by testers on XDA).
+- Bluetooth, MTP and the rear camera, which testers reported on the 23.2 build, are fixed in 24.0-20261207. See the release notes for the details.
 - App windows are composed on the GPU to avoid a MediaTek display driver problem. Only video uses the hardware overlay.
 - Google Play services are not included. You can install apps from F-Droid or Aurora Store.
 
