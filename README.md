@@ -10,18 +10,21 @@ These are experimental builds. They are tested on one tablet only.
 
 | Works | Not tested |
 |---|---|
-| Display, touch | Headphone jack |
-| Wi-Fi | Bluetooth pairing and Bluetooth audio |
-| Bluetooth: turning on and finding devices (from 24.0-20261207) | |
-| Front and rear camera (rear camera declared to apps from 24.0-20261207) | |
+| Display, touch | Bluetooth keyboards and mice |
+| Wi-Fi | |
+| Bluetooth: turning on, pairing and audio (checked with a Bluetooth speaker; from 24.0-20261207) | |
+| Front and rear camera, photos and video (rear camera declared to apps from 24.0-20261207) | |
 | File transfer (MTP) and the other USB modes (from 24.0-20261207) | |
-| Speaker sound | |
+| Speaker sound (quieter than on Fire OS, see below) | |
+| Wired headphones (from 24.0-20261208) | |
+| Microphone (checked by recording a video) | |
 | Accelerometer, light sensor | |
 | Battery, USB charging | |
 | Hardware video decoding (live streams checked in SOOP and Chzzk) | |
 | OTA updates through the built-in Updater (from 24.0-20261206) | |
 
-- Bluetooth, MTP and the rear camera, which testers reported on the 23.2 build, are fixed in 24.0-20261207. See the release notes for the details.
+- Bluetooth, MTP and the rear camera, which testers reported on the 23.2 build, are fixed in 24.0-20261207, and wired headphones in 24.0-20261208. See the release notes for the details.
+- The speaker is quieter than on Fire OS, which boosts it with Dolby processing that these builds do not have. Turn the volume up.
 - App windows are composed on the GPU to avoid a MediaTek display driver problem. Only video uses the hardware overlay.
 - Google Play services are not included. You can install apps from F-Droid or Aurora Store.
 
