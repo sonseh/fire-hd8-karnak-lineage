@@ -10,9 +10,10 @@ These are experimental builds. They are tested on one tablet only.
 
 | Works | Not tested |
 |---|---|
-| Display, touch | Bluetooth keyboards and mice |
+| Display, touch | |
 | Wi-Fi | |
 | Bluetooth: turning on, pairing and audio (checked with a Bluetooth speaker; from 24.0-20261207) | |
+| Bluetooth keyboard and mouse | |
 | Front and rear camera, photos and video (rear camera declared to apps from 24.0-20261207) | |
 | File transfer (MTP) and the other USB modes (from 24.0-20261207) | |
 | Speaker sound (quieter than on Fire OS, see below) | |
