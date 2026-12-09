@@ -1,14 +1,14 @@
 [
   {
-    "datetime": 1796688126,
+    "datetime": 1796774508,
     "type": "unofficial",
     "version": "24.0",
     "files": [
       {
-        "filename": "lineage-24.0-20261208-UNOFFICIAL-karnak.zip",
-        "sha256": "7d356e170c0305edcbe6ded823d321ad1a55def0124c8f5ab99032f1265b8f7a",
-        "size": 834768648,
-        "url": "https://github.com/sonseh/fire-hd8-karnak-lineage/releases/download/24.0-20261208/lineage-24.0-20261208-UNOFFICIAL-karnak.zip",
+        "filename": "lineage-24.0-20261209-UNOFFICIAL-karnak.zip",
+        "sha256": "61eadc638d775dc0443063f272812dfc5b51169b1a429960ed756a6c3cd6f5fa",
+        "size": 840646535,
+        "url": "https://github.com/sonseh/fire-hd8-karnak-lineage/releases/download/24.0-20261209/lineage-24.0-20261209-UNOFFICIAL-karnak.zip",
         "os_patch_level": "2026-11-01",
         "os_sdk_level": 37
       }
