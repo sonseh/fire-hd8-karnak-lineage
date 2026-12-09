@@ -10,13 +10,13 @@ These are experimental builds. They are tested on one tablet only.
 
 | Works | Not tested |
 |---|---|
-| Display, touch | |
+| Display, touch | Dolby with wired headphones and Bluetooth audio |
 | Wi-Fi | |
 | Bluetooth: turning on, pairing and audio (checked with a Bluetooth speaker; from 24.0-20261207) | |
 | Bluetooth keyboard and mouse | |
 | Front and rear camera, photos and video (rear camera declared to apps from 24.0-20261207) | |
 | File transfer (MTP) and the other USB modes (from 24.0-20261207) | |
-| Speaker sound (quieter than on Fire OS, see below) | |
+| Speaker sound, with the Fire OS Dolby tuning (Dolby Atmos, from 24.0-20261209) | |
 | Wired headphones (from 24.0-20261208) | |
 | Microphone (checked by recording a video) | |
 | Accelerometer, light sensor | |
@@ -24,8 +24,8 @@ These are experimental builds. They are tested on one tablet only.
 | Hardware video decoding (live streams checked in SOOP and Chzzk) | |
 | OTA updates through the built-in Updater (from 24.0-20261206) | |
 
-- Bluetooth, MTP and the rear camera, which testers reported on the 23.2 build, are fixed in 24.0-20261207, and wired headphones in 24.0-20261208. See the release notes for the details.
-- The speaker is quieter than on Fire OS, which boosts it with Dolby processing that these builds do not have. Turn the volume up.
+- Bluetooth, MTP and the rear camera, which testers reported on the 23.2 build, are fixed in 24.0-20261207, and wired headphones in 24.0-20261208. Bluetooth headsets that disconnected whenever playback paused are fixed in 24.0-20261209. See the release notes for the details.
+- From 24.0-20261209 on, Dolby Atmos (Settings → Sound → Dolby Atmos) is on by default and gives the speaker the same Dolby tuning as Fire OS. Earlier builds had no Dolby processing, so their speaker was quieter. If you prefer the plain sound, turn Dolby off there.
 - App windows are composed on the GPU to avoid a MediaTek display driver problem. Only video uses the hardware overlay.
 - Google Play services are not included. You can install apps from F-Droid or Aurora Store.
 
@@ -82,4 +82,5 @@ Each release comes with its GPL sources.
 - The LineageOS project.
 - The [mt8163](https://github.com/mt8163) team and contributors (488315, bengris32, R0rt1z2 and others) for the karnak device, kernel, vendor and hardware trees this port is based on.
 - k4y0z and xyz\` for amonet.
+- The AOSPA (Paranoid Android) project for the Dolby manager app (Apache-2.0).
 - The testers on XDA for their reports.
