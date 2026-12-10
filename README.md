@@ -20,10 +20,11 @@ These are experimental builds. They are tested on one tablet only.
 | Wired headphones (from 24.0-20261208) | |
 | Microphone (checked by recording a video) | |
 | Accelerometer, light sensor | |
-| Battery, USB charging | 2.4 GHz Wi-Fi with the Wi-Fi driver built from source |
+| Battery, USB charging | |
 | Hardware video decoding (live streams checked in SOOP and Chzzk) | |
 | OTA updates through the built-in Updater (from 24.0-20261206) | |
 | Charging control: stop charging at a limit, the tablet then runs from the charger (from 24.0-20261210) | |
+| Battery information: design capacity and maximum capacity (from 24.0-20261210; the maximum capacity is an estimate from the battery tables, not a measurement of wear) | |
 
 - Bluetooth, MTP and the rear camera, which testers reported on the 23.2 build, are fixed in 24.0-20261207, and wired headphones in 24.0-20261208. Bluetooth headsets that disconnected whenever playback paused are fixed in 24.0-20261209. See the release notes for the details.
 - From 24.0-20261209 on, Dolby Atmos (Settings → Sound → Dolby Atmos) is on by default and gives the speaker the same Dolby tuning as Fire OS. Earlier builds had no Dolby processing, so their speaker was quieter. If you prefer the plain sound, turn Dolby off there.
