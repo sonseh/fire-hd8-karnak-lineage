@@ -11,7 +11,7 @@ These are experimental builds. They are tested on one tablet only.
 | Works | Not tested |
 |---|---|
 | Display, touch | Dolby with wired headphones and Bluetooth audio |
-| Wi-Fi | |
+| Wi-Fi (driver built from source from 24.0-20261210) | Bluetooth audio, keyboard and mouse with the Bluetooth driver built from source (24.0-20261210) |
 | Bluetooth: turning on, pairing and audio (checked with a Bluetooth speaker; from 24.0-20261207) | |
 | Bluetooth keyboard and mouse | |
 | Front and rear camera, photos and video (rear camera declared to apps from 24.0-20261207) | |
@@ -20,13 +20,14 @@ These are experimental builds. They are tested on one tablet only.
 | Wired headphones (from 24.0-20261208) | |
 | Microphone (checked by recording a video) | |
 | Accelerometer, light sensor | |
-| Battery, USB charging | |
+| Battery, USB charging | 2.4 GHz Wi-Fi with the Wi-Fi driver built from source |
 | Hardware video decoding (live streams checked in SOOP and Chzzk) | |
 | OTA updates through the built-in Updater (from 24.0-20261206) | |
+| Charging control: stop charging at a limit, the tablet then runs from the charger (from 24.0-20261210) | |
 
 - Bluetooth, MTP and the rear camera, which testers reported on the 23.2 build, are fixed in 24.0-20261207, and wired headphones in 24.0-20261208. Bluetooth headsets that disconnected whenever playback paused are fixed in 24.0-20261209. See the release notes for the details.
 - From 24.0-20261209 on, Dolby Atmos (Settings → Sound → Dolby Atmos) is on by default and gives the speaker the same Dolby tuning as Fire OS. Earlier builds had no Dolby processing, so their speaker was quieter. If you prefer the plain sound, turn Dolby off there.
-- App windows are composed on the GPU to avoid a MediaTek display driver problem. Only video uses the hardware overlay.
+- From 24.0-20261210 on, app windows use the hardware overlay again (they were composed on the GPU since the 23.2 build to avoid black flashes), which makes scrolling smoother. The Wi-Fi, Bluetooth and WMT kernel modules are built from source for this kernel instead of using the Fire OS ones.
 - Google Play services are not included. You can install apps from F-Droid or Aurora Store.
 
 ## Video resolution
@@ -75,12 +76,14 @@ Each release comes with its GPL sources.
 
 - `sources-*-karnak.zip`: the source changes in that build. There are `git format-patch` patches for each project, and `PROJECTS.tsv` lists the original repository and base commit of each one. The base is LineageOS 24.0 plus the karnak trees of the mt8163 organization on GitHub (device/amazon/karnak, kernel 4.9, vendor, hardware/amazon, lineage-23.2 branch).
 - `kernel-amazon-karnak-*.tar.xz`: the full kernel source used for the build (from 24.0 on).
-- The Amazon/MediaTek blobs and prebuilt kernel modules (Wi-Fi, Bluetooth and others) in the vendor image are not built from these sources. Their GPL source is on Amazon's Fire tablet source code page (Fire HD 8, 8th generation).
+- `mt66xx-modules-src-*.tar.xz` (from 24.0-20261210): the source of the Wi-Fi, Bluetooth and WMT kernel modules in the vendor image, with the build commands.
+- The other Amazon/MediaTek blobs in the vendor image are not built from these sources. Their GPL parts are on Amazon's Fire tablet source code page (Fire HD 8, 8th generation).
 
 ## Credits
 
 - The LineageOS project.
 - The [mt8163](https://github.com/mt8163) team and contributors (488315, bengris32, R0rt1z2 and others) for the karnak device, kernel, vendor and hardware trees this port is based on.
 - k4y0z and xyz\` for amonet.
+- The [amazon-oss](https://github.com/amazon-oss) project for publishing the MediaTek connectivity module sources (WMT, Wi-Fi, Bluetooth) that the Wi-Fi and Bluetooth drivers are built from.
 - The AOSPA (Paranoid Android) project for the Dolby manager app (Apache-2.0).
 - The testers on XDA for their reports.
