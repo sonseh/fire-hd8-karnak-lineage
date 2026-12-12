@@ -30,6 +30,7 @@ These are experimental builds. They are tested on one tablet only.
 - From 24.0-20261209 on, Dolby Atmos (Settings → Sound → Dolby Atmos) is on by default and gives the speaker the same Dolby tuning as Fire OS. Earlier builds had no Dolby processing, so their speaker was quieter. If you prefer the plain sound, turn Dolby off there.
 - From 24.0-20261210 on, app windows use the hardware overlay again (they were composed on the GPU since the 23.2 build to avoid black flashes), which makes scrolling smoother. The Wi-Fi, Bluetooth and WMT kernel modules are built from source for this kernel instead of using the Fire OS ones.
 - Google Play services are not included. You can install apps from F-Droid or Aurora Store.
+- From 24.0-20261212 on, the kernel can read the EROFS images that MindTheGapps 17 uses for Google Play services, so they can run as a privileged system app if you add MindTheGapps yourself. Installing MindTheGapps on this tablet was not tested. With 1.5 GB of RAM, expect more background apps to be closed with Google apps installed.
 
 ## Video resolution
 
