@@ -25,12 +25,13 @@ These are experimental builds. They are tested on one tablet only.
 | OTA updates through the built-in Updater (from 24.0-20261206) | |
 | Charging control: stop charging at a limit, the tablet then runs from the charger (from 24.0-20261210) | |
 | Battery information: design capacity and maximum capacity (from 24.0-20261210; the maximum capacity is an estimate from the battery tables, not a measurement of wear) | |
+| Google apps with MindTheGapps 17 arm, added by you (from 24.0-20261212) | OTA updates with Google apps installed |
 
 - Bluetooth, MTP and the rear camera, which testers reported on the 23.2 build, are fixed in 24.0-20261207, and wired headphones in 24.0-20261208. Bluetooth headsets that disconnected whenever playback paused are fixed in 24.0-20261209. See the release notes for the details.
 - From 24.0-20261209 on, Dolby Atmos (Settings → Sound → Dolby Atmos) is on by default and gives the speaker the same Dolby tuning as Fire OS. Earlier builds had no Dolby processing, so their speaker was quieter. If you prefer the plain sound, turn Dolby off there.
 - From 24.0-20261210 on, app windows use the hardware overlay again (they were composed on the GPU since the 23.2 build to avoid black flashes), which makes scrolling smoother. The Wi-Fi, Bluetooth and WMT kernel modules are built from source for this kernel instead of using the Fire OS ones.
 - Google Play services are not included. You can install apps from F-Droid or Aurora Store.
-- From 24.0-20261212 on, the kernel can read the EROFS images that MindTheGapps 17 uses for Google Play services, so they can run as a privileged system app if you add MindTheGapps yourself. Installing MindTheGapps on this tablet was not tested. With 1.5 GB of RAM, expect more background apps to be closed with Google apps installed.
+- From 24.0-20261212 on, the kernel can read the EROFS images that MindTheGapps 17 uses for Google Play services, so you can add Google apps yourself. Use the **arm** package of MindTheGapps 17, not arm64 (this tablet's Android is 32-bit), and flash it in TWRP after the ROM, before the first boot or right after a data wipe. Checked on one tablet: Google Play services runs as a privileged system app and the Play Store works. With 1.5 GB of RAM, Google apps make the tablet slower and close background apps more often.
 
 ## Video resolution
 
