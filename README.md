@@ -25,7 +25,7 @@ These are experimental builds. They are tested on one tablet only.
 | OTA updates through the built-in Updater (from 24.0-20261206) | |
 | Charging control: stop charging at a limit, the tablet then runs from the charger (from 24.0-20261210) | |
 | Battery information: design capacity and maximum capacity (from 24.0-20261210; the maximum capacity is an estimate from the battery tables, not a measurement of wear) | |
-| Google apps with MindTheGapps 17 arm, added by you (from 24.0-20261212); kept by updates in TWRP (from 24.0-20261213) | An OTA update through the Updater with Google apps installed (it runs the same install script as TWRP) |
+| Google apps with MindTheGapps 17 arm, added by you (from 24.0-20261212); kept by updates in TWRP or through the Updater (from 24.0-20261213) | |
 
 - Bluetooth, MTP and the rear camera, which testers reported on the 23.2 build, are fixed in 24.0-20261207, and wired headphones in 24.0-20261208. Bluetooth headsets that disconnected whenever playback paused are fixed in 24.0-20261209. See the release notes for the details.
 - From 24.0-20261209 on, Dolby Atmos (Settings → Sound → Dolby Atmos) is on by default and gives the speaker the same Dolby tuning as Fire OS. Earlier builds had no Dolby processing, so their speaker was quieter. If you prefer the plain sound, turn Dolby off there.
@@ -65,6 +65,7 @@ From the 24.0-20261206 build on, the built-in LineageOS **Updater** finds new re
 
 - In **Settings → System → Updater**, check for updates, download the new build and tap Install. The tablet reboots to TWRP, installs the zip by itself and starts again. In our test this took about 4 minutes from the reboot. Your data stays.
 - The first build with OTA support (24.0-20261206) has to be installed once by hand in TWRP, as above. The Updater of older builds does not look at this repository.
+- **Install local update** in the Updater menu installs a zip you downloaded yourself. Keep the screen on and stay in the Updater until it says "Update imported" (about 40 seconds in our test): if the screen turns off or you switch apps, the Updater cancels the import.
 - The Updater reads the list in [`ota/karnak.json`](ota/karnak.json) in this repository. The list is updated with every new release.
 - All builds are signed with the same keys (AOSP test-keys), so they install over each other without a data wipe.
 - If TWRP stays on its main screen and does not start the install, go to **Install** and pick the zip in the `/data/lineageos_updates/` folder yourself.
