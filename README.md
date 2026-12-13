@@ -25,13 +25,14 @@ These are experimental builds. They are tested on one tablet only.
 | OTA updates through the built-in Updater (from 24.0-20261206) | |
 | Charging control: stop charging at a limit, the tablet then runs from the charger (from 24.0-20261210) | |
 | Battery information: design capacity and maximum capacity (from 24.0-20261210; the maximum capacity is an estimate from the battery tables, not a measurement of wear) | |
-| Google apps with MindTheGapps 17 arm, added by you (from 24.0-20261212) | OTA updates with Google apps installed |
+| Google apps with MindTheGapps 17 arm, added by you (from 24.0-20261212); kept by updates in TWRP (from 24.0-20261213) | An OTA update through the Updater with Google apps installed (it runs the same install script as TWRP) |
 
 - Bluetooth, MTP and the rear camera, which testers reported on the 23.2 build, are fixed in 24.0-20261207, and wired headphones in 24.0-20261208. Bluetooth headsets that disconnected whenever playback paused are fixed in 24.0-20261209. See the release notes for the details.
 - From 24.0-20261209 on, Dolby Atmos (Settings → Sound → Dolby Atmos) is on by default and gives the speaker the same Dolby tuning as Fire OS. Earlier builds had no Dolby processing, so their speaker was quieter. If you prefer the plain sound, turn Dolby off there.
 - From 24.0-20261210 on, app windows use the hardware overlay again (they were composed on the GPU since the 23.2 build to avoid black flashes), which makes scrolling smoother. The Wi-Fi, Bluetooth and WMT kernel modules are built from source for this kernel instead of using the Fire OS ones.
 - Google Play services are not included. You can install apps from F-Droid or Aurora Store.
 - From 24.0-20261212 on, the kernel can read the EROFS images that MindTheGapps 17 uses for Google Play services, so you can add Google apps yourself. Use the **arm** package of MindTheGapps 17, not arm64 (this tablet's Android is 32-bit), and flash it in TWRP after the ROM, before the first boot or right after a data wipe. Checked on one tablet: Google Play services runs as a privileged system app and the Play Store works. With 1.5 GB of RAM, Google apps make the tablet slower and close background apps more often.
+- From 24.0-20261213 on, updates keep Google apps. The LineageOS script that saves add-ons such as MindTheGapps during an update did not find the build version in this tablet's TWRP and skipped them, so earlier builds lost Google apps when they were updated. The script in the new zip does the work, so updating from 24.0-20261212 to 24.0-20261213 already keeps them. The same build also fixes Updater installs that failed after TWRP had been used, and connecting to Wi-Fi networks that offer the SHA256 variant of WPA2 (often with protected management frames required).
 
 ## Video resolution
 
@@ -68,6 +69,7 @@ From the 24.0-20261206 build on, the built-in LineageOS **Updater** finds new re
 - All builds are signed with the same keys (AOSP test-keys), so they install over each other without a data wipe.
 - If TWRP stays on its main screen and does not start the install, go to **Install** and pick the zip in the `/data/lineageos_updates/` folder yourself.
 - Keep the charger connected so the tablet does not turn off during the install.
+- On 24.0-20261212 and earlier, the Updater can fail to start the install after TWRP has been used, because TWRP can leave the folder the Updater writes to (`/cache/recovery`) with a label Android does not accept. Then install the zip in TWRP by hand once. From 24.0-20261213 on, Android fixes that label at every boot.
 
 ## USB debugging
 
